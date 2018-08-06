@@ -4,7 +4,7 @@
 * [visualizer](http://adaptivecards.io/visualizer/index.html)
 * [samples](http://adaptivecards.io/samples)
 * [Message Card Playground](http://messagecardplayground.azurewebsites.net)
-
+* Designer: [Source](https://github.com/Microsoft/AdaptiveCards/tree/master/source/nodejs/adaptivecards-designer), [Live demo](https://acdesignerbeta.azurewebsites.net/)
 
 ***
 
